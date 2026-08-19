@@ -6,7 +6,7 @@ A HealthDefinition table is the main information Custom Health API stores for ea
 The main key used to register this HealthDefinition. This is also needed to get the HealthDefinition from CustomHealthAPI later. 
 
 Custom Health API registers all Vanilla HealthDefinition's with the following keys: 
-**`RED_HEART, EMPTY_HEART, COIN_HEART, EMPTY_COIN_HEART, ROTTEN_HEART, SOUL_HEART, BLACK_HEART, BONE_HEART, BROKEN_HEART, BROKEN_COIN_HEART, "ETERNAL_HEART", "GOLDEN_HEART"`.
+**`RED_HEART, EMPTY_HEART, COIN_HEART, EMPTY_COIN_HEART, ROTTEN_HEART, SOUL_HEART, BLACK_HEART, BONE_HEART, BROKEN_HEART, BROKEN_COIN_HEART, ETERNAL_HEART, GOLDEN_HEART`.
 
 
 # Type
