@@ -4,32 +4,32 @@ Here you'll find documentation on the various Library functions for Custom Healt
 There are six main health Registry methods, each requiring a 'key' and a HealthDefinition table (See [Health Definitions](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) for more information). Key's should follow the the standard CHAPI format of full capitalization (e.g. "RED_HEART").
 
 ## RegisterRedHealth
-`void ( Key [as String], info [as HealthDefinition] )`
+`void RegisterRedHealth ( Key [as String], info [as HealthDefinition] )`
 
 Registers a Red Health Type, which will fill Empty Containers, Bone Hearts, etc.
 
 ## RegisterSoulHealth
-`void ( Key [as String], info [as HealthDefinition] )`
+`void RegisterSoulHealth ( Key [as String], info [as HealthDefinition] )`
 
 Registers a Soul Health Type, such as Soul or Black hearts.
 
 ## RegisterHealthContainer
-`void ( Key [as String], info [as HealthDefinition] )`
+`void RegisterHealthContainer ( Key [as String], info [as HealthDefinition] )`
 
 Registers a Container that can hold the various registered Red Health Types.
 
 ## RegisterHealthOverlay
-`void ( Key [as String], info [as HealthDefinition] )`
+`void RegisterHealthOverlay ( Key [as String], info [as HealthDefinition] )`
 
 Registers an overlay such as Golden Hearts.
 
 ## RegisterAfterHealthIcon
-`void ( key [as String], info [as HealthDefinition] )`
+`void RegisterAfterHealthIcon ( key [as String], info [as HealthDefinition] )`
 
 Registers a health icon that appears after a health bar such as the Holy Mantle indicator.
 
 ## RegisterBelowHealthIcon
-`void ( key [as String], info [as HealthDefinition] )`
+`void RegisterBelowHealthIcon ( key [as String], info [as HealthDefinition] )`
 
 Registers a health icon that appears below a health bar.
 
@@ -37,6 +37,6 @@ Registers a health icon that appears below a health bar.
 The registry Custom Health API uses to keep track of the various health pickups. Stuff like Red Hearts, Scarred Hearts, Soul Hearts, etc.
 
 ## RegisterHeartPickup
-`void ( var [as Entity.Variant], subt [as Entity.SubType], info [as PickupDefinition] )`
+`void RegisterHeartPickup ( var [as Entity.Variant], subt [as Entity.SubType], info [as PickupDefinition] )`
 
 Registers a pickup as a Heart entity.
