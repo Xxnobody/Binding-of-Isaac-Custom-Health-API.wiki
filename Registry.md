@@ -1,4 +1,4 @@
-Here you'll find documentation on the various Library functions for Custom Health API. All off these methods can be access using `CustomHealthAPI.Library`.
+Here you'll find documentation on the various registry functions for Custom Health API. All off these methods can be access using `CustomHealthAPI.Library`.
 
 # Health Registry
 There are six main health Registry methods, each requiring a 'key' and a HealthDefinition table (See [Health Definitions](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) for more information). Key's should follow the the standard CHAPI format of full capitalization (e.g. "RED_HEART").
@@ -36,7 +36,19 @@ Registers a health icon that appears below a health bar.
 # Pickup Registry
 The registry Custom Health API uses to keep track of the various health pickups. Stuff like Red Hearts, Scarred Hearts, Soul Hearts, etc.
 
+## RegisterPickupEntity
+`void RegisterPickupEntity ( Number(int) Var, Number(int) Sub, PickupDefinition Info )`
+
+Registers a pickup to Custom Health API using Entity.SubType, Entity.SubType, and a [PickupDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions).
+
 ## RegisterHeartPickup
 `void RegisterHeartPickup ( Number(int) Var, Number(int) Sub, PickupDefinition Info )`
 
-Registers a pickup as a Heart entity using Entity.SubType, Entity.SubType, and a PickupDefinition.
+Registers a pickup as a Heart entity using Entity.SubType, Entity.SubType, and a [PickupDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions). This can also be achieved by setting Info.IsHeart to true while using RegisterPickupEntity instead.
+
+# Misc Registry Tools
+Custom Health API Also provides several tools to help work with its registry.
+
+## DefineContainerForRedHealth
+`void DefineContainerForRedHealth ( String RedKey, String ContainerKey, table AnimationFilenames, table AnimationNames )`
+A useful function for converting a Container to a certain Red Health type.
