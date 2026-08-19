@@ -58,6 +58,19 @@ All enums Custom Health API provides/uses for its various methods and callbacks.
 * GET_GULLET_HEART_KEY
 * SHOULD_RENDER_BELOW_HEALTH_ICON
 
+
+# CallbackPriorities
+* FIRST = -9223372036854775808
+* EARLY = -920
+* LATE = 920
+* LAST = inf
+
+# HealthKinds
+* NONE = -1
+* HEART = 0
+* COIN = 1
+
+
 # HealthTypes
 * Red = 0
 * SOUL = 1
@@ -66,10 +79,15 @@ All enums Custom Health API provides/uses for its various methods and callbacks.
 * AFTER_HEALTH_ICON = 4
 * BELOW_HEALTH_ICON = 5
 
-# HealthKinds
+
+# MantleType
+* UNKNOWN = -2
 * NONE = -1
-* HEART = 0
-* COIN = 1
+* HOLY = 0
+* WOODEN_CROSS = 1
+* BLANKET = 2
+* HOLY_CARD = 3
+
 
 # OverlayFlags
 * REVERSE_ORDER = 1 << 0  -- Overlay from Left-to-Right instead of the default Right-to-Left
@@ -87,11 +105,26 @@ All enums Custom Health API provides/uses for its various methods and callbacks.
 * NONBROKEN = OverlayFlags.ANY_HP | OverlayFlags.ANY_CONTAINER
 * ALL = OverlayFlags.NONBROKEN | OverlayFlags.BROKEN
 
+
 # OverlayFlagSets
 * GOLDEN = { CustomHealthAPI.Enums.OverlayFlags.ANY_HP }
 * ETERNAL = {CustomHealthAPI.Enums.OverlayFlags.RED | CustomHealthAPI.Enums.OverlayFlags.EMPTY_CONTAINER, CustomHealthAPI.Enums.OverlayFlags.ALL | CustomHealthAPI.Enums.OverlayFlags.REVERSE_ORDER}
+
 
 # OverlayMode
 * NORMAL = 0  -- Standard overlay behaviour - overlays fill overtop hearts end to end and can move if the size of the health bar changes.
 * STICKY_STRICT = 1  -- Once overlayed on a heart, stay overlayed on THAT specific heart only, until it is removed or becomes ineligible for overlaying.
 * STICKY_LITE = 2  -- Like sticky, but if the overlayed heart is removed, tries to move to another nearby heart if possible.
+
+
+# PlayerSlot
+* STRAWMAN = -1
+* PLAYER_ONE = 0
+* PLAYER_TWO = 1
+* PLAYER_THREE = 2
+* PLAYER_FOUR = 3
+* ESAU = 4
+* PLAYER_ONE_ESAU = 4
+* PLAYER_TWO_ESAU = 5
+* PLAYER_THREE_ESAU = 6
+* PLAYER_FOUR_ESAU = 7
