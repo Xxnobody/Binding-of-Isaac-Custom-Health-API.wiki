@@ -1,4 +1,4 @@
-Custom Health API has its own sound playing system which allows for easier storage of sounds for later use. A CHAPI sound can be onne of the following types:
+Custom Health API has its own sound playing system which allows for easier storage of sounds for later use. A CHAPI sound can be one of the following types:
 
 
 # Function
