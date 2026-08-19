@@ -1,7 +1,7 @@
 A HealthDefinition table is the main information Custom Health API stores for each heart type upon registration of it. Each HealthDefinition can have many different data points, all of which are described below.
 
 # Key
-`string`
+## `string`
 
 The main key used to register this HealthDefinition. This is also needed to get the HealthDefinition from CustomHealthAPI later. 
 
