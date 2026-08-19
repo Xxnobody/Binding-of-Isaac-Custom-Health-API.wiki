@@ -43,7 +43,9 @@ As an example, Rotten Hearts are registered with this table: AnimationFilenames 
 The value used for this HealthDefinition when determining the order of hearts on a players health bar. Higher numbers are ordered farther down the health bar, and two HealthDefinitions with the same SortOrder mix with each other (i.e. Soul/Black Hearts). Custom Health API registers all Vanilla HealthDefinition's with the following SortOrders: 
 
 RED_HEART / EMPTY_HEART / COIN_HEART / EMPTY_COIN_HEART / ETERNAL_HEART / GOLDEN_HEART = 0
+
 ROTTEN_HEART / SOUL_HEART / BLACK_HEART / BONE_HEART = 100
+
 BROKEN_HEART / BROKEN_COIN_HEART = 999999
 
 
@@ -51,8 +53,11 @@ BROKEN_HEART / BROKEN_COIN_HEART = 999999
 The value used for this HealthDefinition when determining which hearts will override others on a players health bar. Higher numbers overwrite lower ones, Overlay always overlay or overwrite other overlays, Containers will always overwrite Soul or overwrite other containers, and Soul will always overwrite other soul health types. Custom Health API registers all Vanilla HealthDefinition's with the following AddPriorities: 
 
 RED_HEART / COIN_HEART / BONE_HEART / ETERNAL_HEART / GOLDEN_HEART = 0
+
 ROTTEN_HEART / SOUL_HEART = 100
+
 BLACK_HEART = 150
+
 BROKEN_HEART / BROKEN_COIN_HEART = 999999
 
 
