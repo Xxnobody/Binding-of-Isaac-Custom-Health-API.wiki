@@ -1,29 +1,41 @@
 A HealthDefinition table is the main information Custom Health API stores for each heart type upon registration of it. Each HealthDefinition can have many different data points, all of which are described below.
 
-# Key (string)
+# Key
+`string`
+
 The main key used to register this HealthDefinition. This is also needed to get the HealthDefinition from CustomHealthAPI later. 
 
 Custom Health API registers all Vanilla HealthDefinition's with the following keys: 
 `"RED_HEART", "EMPTY_HEART", "COIN_HEART", "EMPTY_COIN_HEART", "ROTTEN_HEART", "SOUL_HEART", "BLACK_HEART", "BONE_HEART", "BROKEN_HEART", "BROKEN_COIN_HEART", "ETERNAL_HEART", "GOLDEN_HEART"`.
 
 
-# Type (HealthType/int)
+# Type
+`HealthType (int)`
+
 The HealthType of the HealthDefinition. 
 
 
-# Kind (HealthKind/int)
+# Kind
+`HealthKind (int)`
+
 The HealthKind of the HealthDefinition.
 
 
-# MaxHP (int)
+# MaxHP
+`int`
+
 The total amount of damage this HealthDefinition can take. A Red/Soul Heart has a MaxHP of 2, while a Bone/Rotten Heart has a MaxHP of 1. Values registered will always be rounded up to the nearest integer.
 
 
-# AnimationFilename (string/anm2)
+# AnimationFilename
+`string / anm2`
+
 The filepath of the anm2 file for this HealthDefinition. When registering or getting a Red Health Type (e.g. "RED_HEART" and not the Container "EMPTY_HEART"), you must use AnimationFilenames instead.
 
 
-# AnimationName (string|table/array)
+# AnimationName
+`string | table (array)`
+
 The name(s) of the animation for this HealthDefinition. For health with more than one value (e.g. "BlackHeartHalf" & "BlackHeartFull"), use an array table starting with the lowest value (e.g. "BlackHeartHalf") and ending with the highest (e.g. "BlackHeartFull"). When registering or getting a Red Health Type (e.g. "RED_HEART" and not the Container "EMPTY_HEART"), you must use AnimationNames instead.
 
 
