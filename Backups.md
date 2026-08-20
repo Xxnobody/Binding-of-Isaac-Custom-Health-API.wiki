@@ -1,1 +1,1 @@
-Custom Health API has the ability to backup and save 
+Custom Health API has the ability to save and load player health in the form of json backups. 
