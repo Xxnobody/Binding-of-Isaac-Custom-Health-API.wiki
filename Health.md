@@ -1,0 +1,16 @@
+Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features.
+
+# AddHealth
+**`void AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
+
+Adds the provided amount of the provided HealthDefinition Key to the provided player, properly calling the PRE_ADD_HEALTH callback. If a negative amount is provided, then health is removed instead.
+
+* If ignoreTaintedMaggieDoubling is true, then the health provided will not be doubled for Tainted Magdalene players.
+* If ignoreBethanyCharges is true, then Bethany and Tainted Bethany players will not be given charges where appropriate. This **does not** let them gain the charges as health.
+* If avoidRemovingBone is true, Bone health will not be effected when health is removed.
+* If ignoreStrength is true, Temporary health (i.e. Strength Card) will not be effected when health is removed.
+* If ignoreAlabasterBox is true, charges will not be added to Alabaster Boxes and instead to the player.
+* If ignoreHaveAHeart is true, the rules of the challenge Have a Heart will be ignored.
+* If ignoreShardOfGlass is true, then the Shard of Glass timer will not stop after gaining health from this.
+* If ignoreSpiritShackles is true, the Spirit Shackles will not be reset after gaining health from this.
+* If skipRgonCallbacks is true, then Repentogon callbacks such as MC_PRE_PLAYER_ADD_HEARTS will not be called.
