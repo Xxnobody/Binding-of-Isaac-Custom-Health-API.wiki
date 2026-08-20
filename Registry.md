@@ -56,7 +56,7 @@ Custom Health API Also provides several tools to help work with its registry.
 A useful function for converting a Container to a certain Red Health type.
 
 ## GetHealthDefinition
-`array GetHealthDefinition ( String Key )`
+`HealthDefinition GetHealthDefinition ( String Key )`
 
 Returns a HealthDefinition of the supplied key if one exists.
 
@@ -81,12 +81,12 @@ Returns an array of every HealthDefinition key registered to the supplied pickup
 Returns an array of every HealthDefinition registered to the supplied pickup.
 
 ## GetPickupDefinition
-`array GetPickupDefinition ( Number(int) Variant, Number(int) SubType )`
+`PickupDefinition GetPickupDefinition ( Number(int) Variant, Number(int) SubType )`
 
 Returns a PickupDefinition using the supplied Entity.Variant and Entity.SubType if one exists.
 
 ## GetDefinitionFromPickup
-`array GetDefinitionFromPickup ( Entity pickup )`
+`PickupDefinition GetDefinitionFromPickup ( Entity pickup )`
 
 Returns a PickupDefinition of the supplied pickup if one exists.
 
