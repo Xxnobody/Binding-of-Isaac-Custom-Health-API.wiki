@@ -42,23 +42,52 @@ The registry Custom Health API uses to keep track of the various health pickups.
 Registers a pickup to Custom Health API using Entity.SubType, Entity.SubType, and a [PickupDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions).
 
 ## RegisterHeartPickup
-`void RegisterHeartPickup ( Number(int) Var, Number(int) Sub, PickupDefinition Info )`
+`void RegisterHeartPickup ( Number(int) Variant, Number(int) SubType, PickupDefinition Info )`
 
 Registers a pickup as a Heart entity using Entity.SubType, Entity.SubType, and a [PickupDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions). This can also be achieved by setting Info.IsHeart to true while using RegisterPickupEntity instead.
 
 
-
-# Misc Registry Tools
+# Registry Tools
 Custom Health API Also provides several tools to help work with its registry.
 
 ## DefineContainerForRedHealth
 `void DefineContainerForRedHealth ( String RedKey, String ContainerKey, table AnimationFilenames, table AnimationNames )`
+
 A useful function for converting a Container to a certain Red Health type.
 
+## GetHealthDefinition
+`array GetHealthDefinition ( String Key )`
+
+Returns a HealthDefinition of the supplied key if one exists.
+
 ## GetInfoOfKey
-`void GetInfoOfKey ( String Key, String Var )`
+`Variable GetInfoOfKey ( String Key, String Var )`
+
 A nil-safe function for getting the value of a HealthDefinition using a Key and Var.
 
 ## GetInfoOfHealth
-`void GetInfoOfHealth ( HealthDefinition Info, String Var )`
+`Variable GetInfoOfHealth ( HealthDefinition Info, String Var )`
+
 A nil-safe function for getting the value of a HealthDefinition using a Var.
+
+## GetPickupHeartKeys
+`array GetPickupHeartKeys ( Entity pickup )`
+
+Returns an array of every HealthDefinition key registered to the supplied pickup.
+
+## GetPickupHearts
+`array GetPickupHearts ( Entity pickup )`
+
+Returns an array of every HealthDefinition registered to the supplied pickup.
+
+## GetPickupDefinition
+`array GetPickupDefinition ( Number(int) Variant, Number(int) SubType )`
+
+Returns a PickupDefinition using the supplied Entity.Variant and Entity.SubType if one exists.
+
+## GetDefinitionFromPickup
+`array GetDefinitionFromPickup ( Entity pickup )`
+
+Returns a PickupDefinition of the supplied pickup if one exists.
+
+
