@@ -46,6 +46,8 @@ Registers a pickup to Custom Health API using Entity.SubType, Entity.SubType, an
 
 Registers a pickup as a Heart entity using Entity.SubType, Entity.SubType, and a [PickupDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions). This can also be achieved by setting Info.IsHeart to true while using RegisterPickupEntity instead.
 
+
+
 # Misc Registry Tools
 Custom Health API Also provides several tools to help work with its registry.
 
