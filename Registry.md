@@ -52,3 +52,11 @@ Custom Health API Also provides several tools to help work with its registry.
 ## DefineContainerForRedHealth
 `void DefineContainerForRedHealth ( String RedKey, String ContainerKey, table AnimationFilenames, table AnimationNames )`
 A useful function for converting a Container to a certain Red Health type.
+
+## GetInfoOfKey
+`void GetInfoOfKey ( String Key, String Var )`
+A nil-safe function for getting the value of a HealthDefinition using a Key and Var.
+
+## GetInfoOfHealth
+`void GetInfoOfHealth ( HealthDefinition Info, String Var )`
+A nil-safe function for getting the value of a HealthDefinition using a Var.
