@@ -22,7 +22,7 @@ Plays the health CollectSound of the HealthDefinition using the provided key.
 Plays the pickup CollectSound of the PickupDefinition using the provided pickupVariant and pickupSubtype.
 
 # Helpers
-Custom Health API comes with many helper functions, some for internal use and some for everyone. All functions can be accessed with `CustomHealthAPI.Helper`.
+Custom Health API also comes with many helper functions, some for internal use and some for everyone. All functions can be accessed with `CustomHealthAPI.Helper`.
 
 ## CanAffordPrice
 `Boolean CustomHealthAPI.Helper.CanAffordPrice( EntityPlayer player, int price )`
