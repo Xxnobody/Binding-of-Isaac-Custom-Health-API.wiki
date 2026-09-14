@@ -12,13 +12,13 @@ Custom Health API registers all Vanilla HealthDefinition's with the following ke
 # Type
 **`HealthType (int)`**
 
-The HealthType of the HealthDefinition. 
+The [HealthType](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Enums#healthtypes) of the HealthDefinition. 
 
 
 # Kind
 **`HealthKind (int)`**
 
-The HealthKind of the HealthDefinition.
+The [HealthKind](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Enums#healthkinds) of the HealthDefinition.
 
 
 # MaxHP
