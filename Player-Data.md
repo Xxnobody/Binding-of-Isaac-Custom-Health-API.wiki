@@ -38,21 +38,21 @@ The CacheData Custom Health API is using/saving for this player.
 
 ### RedHealthMasks
 
-RedHealthMasks contains an array of arrays that has all of the Red Health types stored as [HeartDatas](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/HeartData). This array does not include Health Containers, see OtherHealthMasks below.
+RedHealthMasks contains an array of arrays that has all of the Red Health types stored as [HeartData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Heart-Data)s. This array does not include Health Containers, see OtherHealthMasks below.
 
 The data structure looks similar to this: 
 `{ RedHealthMasks: [[{Key:"RED_HEART",HP:2}, {Key:"RED_HEART",HP:2}], [{Key:"ROTTEN_HEART",HP:1}]], }`
 
 ### OtherHealthMasks
 
-OtherHealthMasks contains an array of arrays that has all of the Soul Health types stored as [HeartDatas](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/HeartData).
+OtherHealthMasks contains an array of arrays that has all of the Soul Health types stored as [HeartData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Heart-Data)s.
 
 The data structure looks similar to this: 
 `{ OtherHealthMasks: [[{Key:"EMPTY_HEART",HalfCapacity:false,HP:0}, {Key:"EMPTY_HEART",HalfCapacity:false,HP:0}], [{Key:"SOUL_HEART",HP:2},{Key:"BLACK_HEART",HP:2},{Key:"BONE_HEART",HalfCapacity:false,HP:1}]], }`
 
 ### OverlayHealthMaskLayers
 
-OverlayHealthMaskLayers contains an array of arrays that has all of the Overlay Health types stored as [HeartDatas](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/HeartData).
+OverlayHealthMaskLayers contains an array of arrays that has all of the Overlay Health types stored as [HeartData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Heart-Data)s.
 
 The data structure looks similar to this: 
 `{ OverlayHealthMaskLayers: [[[{Key:"ETERNAL_HEART",HP:1}]],[[{Key:"GOLDEN_HEART",HP:0}]]], }`
