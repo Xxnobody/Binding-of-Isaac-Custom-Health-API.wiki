@@ -1,7 +1,6 @@
 # Custom Health API
-* [Home][home]
-<summary>Data Types</summary>
-### Heading
+[Home][home]
+[Data Types]
   [CacheData][cacheData]
   [HeartData][heartData]
 
