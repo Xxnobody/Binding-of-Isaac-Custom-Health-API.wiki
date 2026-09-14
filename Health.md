@@ -1,4 +1,4 @@
-Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features.
+Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features. All functions can be accessed with CustomHealthAPI.Library.
 
 # AddHealth
 **`void AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
@@ -24,3 +24,13 @@ Removes the provided red HealthDefinition Key at the provided index.
 **`void RemoveOtherKey ( EntityPlayer player, Number(int) index )`**
 
 Removes the provided non-red HealthDefinition Key at the provided index.
+
+# CanPickHeart
+**`void CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
+
+Returns true if the provided pickup is a heart and if the provided player can gain the heart.
+
+# CanPickHeart
+**`void CanPickHeart( EntityPlayer player, String key )`**
+
+Returns true if the provided player can pickup a heart using the provided HealthDefinition Key.
