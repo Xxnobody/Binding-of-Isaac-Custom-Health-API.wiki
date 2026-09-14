@@ -2,8 +2,8 @@
 [Home][home]
 <details>
 <summary>Data Types</summary>
-  ## [CacheData][cacheData]
-  ## [HeartData][heartData]
+  [CacheData][cacheData]
+  [HeartData][heartData]
 
 </details>
 
