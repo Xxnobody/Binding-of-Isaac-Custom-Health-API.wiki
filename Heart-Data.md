@@ -3,7 +3,7 @@ A HeartData table is the main information Custom Health API stores for each hear
 # Key
 **`String`**
 
-The HealthDefinition Key of the stored heart.
+The [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key of the stored heart.
 
 # HP
 **`Number (int)`**
