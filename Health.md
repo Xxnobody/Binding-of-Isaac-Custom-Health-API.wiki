@@ -1,4 +1,4 @@
-Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features. All functions can be accessed with CustomHealthAPI.Library.
+Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features. All functions can be accessed with `CustomHealthAPI.Library`.
 
 # AddHealth
 **`void CustomHealthAPI.Library.AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
