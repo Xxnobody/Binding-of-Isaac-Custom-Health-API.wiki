@@ -1,6 +1,6 @@
 Custom Health API has the ability to save and load player health in the form of json backups. All functions can be accessed with `CustomHealthAPI.Library`.
 
-Backup data consists of a table storing [PlayerData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/PlayerData), and uses the follwoing structure:
+Backup data consists of a table storing [PlayerData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Player-Data), and uses the follwoing structure:
 
 `{Mainplayers: {"PlayerID": PlayerData, "AnotherPlayerID": PlayerData}, Subplayers: {}}`
 
