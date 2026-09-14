@@ -10,3 +10,8 @@ Clears the CHAPI health cache for the provided player.
 
 Clears the CHAPI health data for the provided player. If includeOtherData is provided as true, then this also clears the extra miscellaneous data CHAPI saves for the player. 
 
+# PlayHealthCollectSound
+**`void CustomHealthAPI.Library.PlayHealthCollectSound( String key )`**
+
+Plays the health CollectSound of the HealthDefinition using the provided key.
+
