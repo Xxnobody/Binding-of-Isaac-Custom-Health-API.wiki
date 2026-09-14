@@ -4,12 +4,12 @@ Custom Health API provides several tools for modders to access and manipulate th
 ## ClearHPCache
 **`void CustomHealthAPI.Library.ClearHPCache( EntityPlayer player )`**
 
-Clears the [CacheData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/CacheData) for the provided player.
+Clears the [CacheData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Cache-Data) for the provided player.
 
 ## ResetPlayerData
 **`void CustomHealthAPI.Library.ResetPlayerData( EntityPlayer player, Boolean includeOtherData )`**
 
-Clears the [PlayerData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/PlayerData) for the provided player. If includeOtherData is provided as true, then this also clears the extra miscellaneous data CHAPI saves for the player. 
+Clears the [PlayerData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Player-Data) for the provided player. If includeOtherData is provided as true, then this also clears the extra miscellaneous data CHAPI saves for the player. 
 
 ## PlayHealthCollectSound
 **`void CustomHealthAPI.Library.PlayHealthCollectSound( String key )`**
