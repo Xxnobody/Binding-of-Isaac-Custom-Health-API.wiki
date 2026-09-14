@@ -21,9 +21,9 @@ Adds the provided amount of the provided HealthDefinition Key to the provided pl
 Returns the total amount the provided player has of the provided HealthDefinition Key, with most hearts counting as 2. If the player has has 2 full Soul Hearts this will return 4. If the player has 2 Red Heart Containers and the provided Key is "RED_HEART", but the player has only 1 full and 1 half full Red Hearts this will return 3. If the player has 1 Rotten Heart, this will return 1.
 
 # GetHealthInOrder
-**`void CustomHealthAPI.Library.GetHealthInOrder( EntityPlayer player )`**
+**`Table[] CustomHealthAPI.Library.GetHealthInOrder( EntityPlayer player )`**
 
-Returns an ordered table of Red and Other HealthDefinitions for the provided player. The table is an array of the following data structure: {Red = HealthDefinition, Other = HealthDefinition}
+Returns an ordered array of tables containing Red and Other [HeartDatas](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/HeartData) for the provided player. Each table in the array uses the following data structure: {Red = HeartData, Other = HeartData}
 
 # RemoveRedKey
 **`void CustomHealthAPI.Library.RemoveRedKey ( EntityPlayer player, Number(int) index )`**
