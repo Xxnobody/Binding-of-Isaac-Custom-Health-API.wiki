@@ -3,7 +3,7 @@ Custom Health API provides several functions to help manipulate the health of pl
 # AddHealth
 **`void CustomHealthAPI.Library.AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
 
-Adds the provided amount of the provided HealthDefinition Key to the provided player, properly calling the PRE_ADD_HEALTH callback. If a negative amount is provided, then health is removed instead.
+Adds the provided amount of the provided [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definition) Key to the provided player, properly calling the PRE_ADD_HEALTH callback. If a negative amount is provided, then health is removed instead.
 
 * If **ignoreTaintedMaggieDoubling** is true, then the health provided will not be doubled for Tainted Magdalene players.
 * If **ignoreBethanyCharges** is true, then Bethany and Tainted Bethany players will not be given charges where appropriate. This **does not** let them gain the charges as health.
