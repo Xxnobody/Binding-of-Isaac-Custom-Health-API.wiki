@@ -15,6 +15,11 @@ Adds the provided amount of the provided HealthDefinition Key to the provided pl
 * If **ignoreSpiritShackles** is true, the Spirit Shackles will not be reset after gaining health from this.
 * If **skipRgonCallbacks** is true, then Repentogon callbacks such as MC_PRE_PLAYER_ADD_HEARTS will not be called.
 
+# GetHPOfKey
+**`int CustomHealthAPI.Library.GetHPOfKey ( EntityPlayer player, String Key )`**
+
+Returns the total amount the provided player has of the provided HealthDefinition Key, with most hearts counting as 2. If the player has has 2 full Soul Hearts this will return 4. If the player has 2 Red Heart Containers and the provided Key is "RED_HEART", but the player has only 1 full and 1 half full Red Hearts this will return 3. If the player has 1 Rotten Heart, this will return 1.
+
 # RemoveRedKey
 **`void CustomHealthAPI.Library.RemoveRedKey ( EntityPlayer player, Number(int) index )`**
 
