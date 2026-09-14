@@ -11,7 +11,7 @@
 
 <details>
 <summary>Definitions</summary>
- &emsp; <a href="https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definition">Health Definition</a>
+ &emsp; <a href="https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions">Health Definition</a>
 
- &emsp; <a href="https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definition">Pickup Definition</a>
+ &emsp; <a href="https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Pickup-Definitions">Pickup Definition</a>
 </details>
