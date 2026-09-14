@@ -15,3 +15,7 @@ Clears the CHAPI health data for the provided player. If includeOtherData is pro
 
 Plays the health CollectSound of the HealthDefinition using the provided key.
 
+# PlayCustomPickupCollectSound
+**`void CustomHealthAPI.Library.PlayCustomPickupCollectSound( Int pickupVariant, Int pickupSubtype )`**
+
+Plays the pickup CollectSound of the PickupDefinition using the provided pickupVariant and pickupSubtype.
