@@ -23,7 +23,7 @@ Returns the total amount the provided player has of the provided HealthDefinitio
 # GetHealthInOrder
 **`Table[] CustomHealthAPI.Library.GetHealthInOrder( EntityPlayer player )`**
 
-Returns an ordered array of tables containing Red and Other [HeartDatas](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/HeartData) for the provided player. Each table in the array uses the following data structure: {Red = HeartData, Other = HeartData}
+Returns an ordered array of tables containing Red and Other [HeartData](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Heart-Data)s for the provided player. Each table in the array uses the following data structure: {Red = HeartData, Other = HeartData}
 
 # RemoveRedKey
 **`void CustomHealthAPI.Library.RemoveRedKey ( EntityPlayer player, Number(int) index )`**
