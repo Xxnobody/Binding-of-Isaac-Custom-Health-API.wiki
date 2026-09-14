@@ -15,22 +15,22 @@ Adds the provided amount of the provided HealthDefinition Key to the provided pl
 * If **ignoreSpiritShackles** is true, the Spirit Shackles will not be reset after gaining health from this.
 * If **skipRgonCallbacks** is true, then Repentogon callbacks such as MC_PRE_PLAYER_ADD_HEARTS will not be called.
 
-# CustomHealthAPI.Library.RemoveRedKey
-**`void RemoveRedKey ( EntityPlayer player, Number(int) index )`**
+# RemoveRedKey
+**`void CustomHealthAPI.Library.RemoveRedKey ( EntityPlayer player, Number(int) index )`**
 
 Removes the provided red HealthDefinition Key at the provided index.
 
-# CustomHealthAPI.Library.RemoveOtherKey
-**`void RemoveOtherKey ( EntityPlayer player, Number(int) index )`**
+# RemoveOtherKey
+**`void CustomHealthAPI.Library.RemoveOtherKey ( EntityPlayer player, Number(int) index )`**
 
 Removes the provided non-red HealthDefinition Key at the provided index.
 
-# CustomHealthAPI.Library.CanPickHeart
-**`void CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
+# CanPickHeart
+**`void CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
 
 Returns true if the provided pickup is a heart and if the provided player can gain the heart.
 
-# CustomHealthAPI.Library.CanPickHeart
-**`void CanPickHeart( EntityPlayer player, String key )`**
+# CanPickHeart
+**`void CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, String key )`**
 
 Returns true if the provided player can pickup a heart using the provided HealthDefinition Key.
