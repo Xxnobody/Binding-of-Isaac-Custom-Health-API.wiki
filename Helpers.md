@@ -55,3 +55,7 @@ Returns true if the provided player can't gain Red Health Types (i.e. Blue Baby)
 
 Returns true if the provided player can only gain Soul Health Types (i.e. Blue Baby). If ignoreTheSoul is provided as true, then The Soul PlayerTypes will return false.
 
+# RemoveAllHealth
+`void CustomHealthAPI.Helper.RemoveAllHealth( EntityPlayer player )`
+
+Removes all health and data from the provided player, effectively creating a clean slate health-wise.
