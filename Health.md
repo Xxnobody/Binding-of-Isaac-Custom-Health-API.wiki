@@ -36,11 +36,11 @@ Removes the provided red HealthDefinition Key at the provided index.
 Removes the provided non-red HealthDefinition Key at the provided index.
 
 # CanPickHeart
-**`void CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
+**`Boolean CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
 
 Returns true if the provided pickup is a heart and if the provided player can gain the heart.
 
 # CanPickHeart
-**`void CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, String key )`**
+**`Boolean CustomHealthAPI.Library.CanPickHeart( EntityPlayer player, String key )`**
 
 Returns true if the provided player can pickup a heart using the provided HealthDefinition Key.
