@@ -1,8 +1,12 @@
 # Custom Health API
 [Home][home]
-[Data Types]
-  [CacheData][cacheData]
-  [HeartData][heartData]
+<details>
+<summary>Data Types</summary>
+  [## CacheData][cacheData]
+  [## HeartData][heartData]
+
+</details>
+
 
 
 [home]: https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki
