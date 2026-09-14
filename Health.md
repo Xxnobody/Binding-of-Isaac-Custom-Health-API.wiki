@@ -1,7 +1,7 @@
 Custom Health API provides several functions to help manipulate the health of players, similar to vanilla but with more features. All functions can be accessed with CustomHealthAPI.Library.
 
 # AddHealth
-**`void AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
+**`void CustomHealthAPI.Library.AddHealth ( EntityPlayer player, String Key, Number amount, Boolean ignoreTaintedMaggieDoubling, Boolean ignoreBethanyCharges, Boolean avoidRemovingBone, Boolean ignoreStrength, Boolean ignoreAlabasterBox, Boolean ignoreHaveAHeart, Boolean ignoreShardOfGlass, Boolean ignoreSpiritShackles, Boolean skipRgonCallbacks )`**
 
 Adds the provided amount of the provided HealthDefinition Key to the provided player, properly calling the PRE_ADD_HEALTH callback. If a negative amount is provided, then health is removed instead.
 
@@ -15,22 +15,22 @@ Adds the provided amount of the provided HealthDefinition Key to the provided pl
 * If **ignoreSpiritShackles** is true, the Spirit Shackles will not be reset after gaining health from this.
 * If **skipRgonCallbacks** is true, then Repentogon callbacks such as MC_PRE_PLAYER_ADD_HEARTS will not be called.
 
-# RemoveRedKey
+# CustomHealthAPI.Library.RemoveRedKey
 **`void RemoveRedKey ( EntityPlayer player, Number(int) index )`**
 
 Removes the provided red HealthDefinition Key at the provided index.
 
-# RemoveOtherKey
+# CustomHealthAPI.Library.RemoveOtherKey
 **`void RemoveOtherKey ( EntityPlayer player, Number(int) index )`**
 
 Removes the provided non-red HealthDefinition Key at the provided index.
 
-# CanPickHeart
+# CustomHealthAPI.Library.CanPickHeart
 **`void CanPickHeart( EntityPlayer player, EntityPickup pickup )`**
 
 Returns true if the provided pickup is a heart and if the provided player can gain the heart.
 
-# CanPickHeart
+# CustomHealthAPI.Library.CanPickHeart
 **`void CanPickHeart( EntityPlayer player, String key )`**
 
 Returns true if the provided player can pickup a heart using the provided HealthDefinition Key.
