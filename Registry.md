@@ -4,34 +4,34 @@ Here you'll find documentation on the various registry functions for Custom Heal
 There are six main health Registry methods, each requiring a 'key' and a HealthDefinition table (See [Health Definitions](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) for more information). Key's should follow the the standard CHAPI format of full capitalization (e.g. "RED_HEART").
 
 ## RegisterRedHealth
-`void RegisterRedHealth ( string Key, HealthDefinition Info )`
+`void RegisterRedHealth ( string Key, HealthDefinition info )`
 
-Registers a Red Health Type, which will fill Empty Containers, Bone Hearts, etc.
+Registers a Red HealthType using the provided key and info. These fill Empty Containers, Bone Hearts, etc.
 
 ## RegisterSoulHealth
-`void RegisterSoulHealth ( string Key, HealthDefinition Info )`
+`void RegisterSoulHealth ( string Key, HealthDefinition info )`
 
-Registers a Soul Health Type, such as Soul or Black hearts.
+Registers a Soul HealthType using the provided key and info. These don't require containers and render after them, like Soul or Black hearts.
 
 ## RegisterHealthContainer
-`void RegisterHealthContainer ( string Key, HealthDefinition Info )`
+`void RegisterHealthContainer ( string Key, HealthDefinition info )`
 
-Registers a Container that can hold the various registered Red Health Types.
+Registers a Container HealthType using the provided key and info. These can hold the various registered Red Health Types.
 
 ## RegisterHealthOverlay
-`void RegisterHealthOverlay ( string Key, HealthDefinition Info )`
+`void RegisterHealthOverlay ( string Key, HealthDefinition info )`
 
-Registers an overlay such as Golden Hearts.
+Registers an Overlay HealthType using the provided key and info. These render over hearts, like Golden and Eternal Hearts.
 
 ## RegisterAfterHealthIcon
-`void RegisterAfterHealthIcon ( string Key, HealthDefinition Info )`
+`void RegisterAfterHealthIcon ( string Key, HealthDefinition info )`
 
-Registers a health icon that appears after a health bar such as the Holy Mantle indicator.
+Registers an Icon HealthType using the provided key and info. These appear after a health bar such as the Holy Mantle indicator.
 
 ## RegisterBelowHealthIcon
-`void RegisterBelowHealthIcon ( string Key, HealthDefinition Info )`
+`void RegisterBelowHealthIcon ( string Key, HealthDefinition info )`
 
-Registers a health icon that appears below a health bar.
+Registers a Icon HealthType using the provided key and info. Like Icons but renders below a health bar.
 
 # Pickup Registry
 The registry Custom Health API uses to keep track of the various health pickups. Stuff like Red Hearts, Scarred Hearts, Soul Hearts, etc.
