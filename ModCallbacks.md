@@ -35,4 +35,4 @@ Returning (HealthDefinition Key, Amount) will change the HealthDefinition and am
 
 Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
-PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | (boolean || (string, int))
+PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean or <br>(string, int)
