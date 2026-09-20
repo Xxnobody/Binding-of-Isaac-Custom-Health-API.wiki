@@ -4,7 +4,9 @@ Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
 ON_SAVE | ([HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups), isPreGameExit [boolean]) | - | void
 ON_LOAD | - | - | [HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups)
-PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean or <br>(string, int)
+PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / <br>(string, int)
+PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | table / boolean
+POST_RENDER_HP_BAR | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html),  playerSlot [int], renderOffset [Vector], totalHealthRendered [int], flip [boolean], scale [Vector], [Color](https://moddingofisaac.com/docs/rep/Color.html)) | - | void
 
 # ON_SAVE
 Called whenever Custom Health API saves data.
@@ -31,8 +33,32 @@ Called whenever Custom Health API is about to add health to a player.
 
 Return true to force CHAPI to add the health. Returning true will prevent later callback executions.
 
-Returning (HealthDefinition Key, Amount) will change the HealthDefinition and amount. Only the latest callback execution sets these values.
+Return (HealthDefinition Key, Amount) to override the HealthDefinition Key and amount. Only the latest callback execution sets these values.
 
 Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
-PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean or <br>(string, int)
+PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / <br>(string, int)
+
+
+# PRE_RENDER_HP_BAR
+Called before Custom Health API renders a player's Heart HUD.
+
+The playerSlot indicates which player index (1-4) is to be rendered. The renderOffset is a Vector that will offset the Healthbar's position. Flip indicates whether the Healthbar will be flipped.
+
+Return a table `{PlayerSlot = [int], Offset = [Vector], Flip = [boolean], Prevent = [boolean]}` to override the specified values. This will have no effect on later callback executions unless Prevent is set to true. 
+
+Return true to prevent later callback executions.
+
+Name | Function Args | Optional Args | Return Type
+----|------|:----:|----
+PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | table / boolean
+
+
+# POST_RENDER_HP_BAR
+Called after Custom Health API renders a player's Heart HUD.
+
+Returning any value will have no effect on later callback executions.
+
+Name | Function Args | Optional Args | Return Type
+----|------|:----:|----
+POST_RENDER_HP_BAR | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html),  playerSlot [int], renderOffset [Vector], totalHealthRendered [int], flip [boolean], scale [Vector], [EntityPlayer](https://moddingofisaac.com/docs/rep/Color.html)) | - | void
