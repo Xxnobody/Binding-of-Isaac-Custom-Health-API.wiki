@@ -5,6 +5,7 @@ Name | Function Args | Optional Args | Return Type
 [ON_SAVE](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#on_save) | ([HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups), isPreGameExit [boolean]) | - | void
 [ON_LOAD](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#on_load) | - | - | [HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups)
 [PRE_ADD_HEALTH](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#pre_add_health) | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / <br>(string, int)
+[POST_ADD_HEALTH](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#post_add_health) | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | - |void
 [PRE_RENDER_HP_BAR](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#pre_render_hp_bar) | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / table
 [POST_RENDER_HP_BAR](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#post_render_hp_bar) | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html),  playerSlot [int], renderOffset [Vector], totalHealthRendered [int], flip [boolean], scale [Vector], [Color](https://moddingofisaac.com/docs/rep/Color.html)) | - | void
 [PRE_RENDER_HOLY_MANTLE](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/ModCallbacks#pre_render_holy_mantle) | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), healthIndex [int], extraOffset [Vector], flip [boolean], scale [Vector], [Color](https://moddingofisaac.com/docs/rep/Color.html)) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | table
@@ -31,7 +32,7 @@ ON_LOAD | - | - | [HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Cu
 
 
 # PRE_ADD_HEALTH
-Called whenever Custom Health API is about to add health to a player.
+Called before Custom Health API adds health to a player.
 
 Return true to force CHAPI to add the health. Returning true will prevent later callback executions.
 
@@ -40,6 +41,16 @@ Return (HealthDefinition Key, Amount) to override the HealthDefinition Key and a
 Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
 PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / <br>(string, int)
+
+
+# PRE_ADD_HEALTH
+Called after Custom Health API adds health to a player.
+
+Returning any value will have no effect on later callback executions.
+
+Name | Function Args | Optional Args | Return Type
+----|------|:----:|----
+POST_ADD_HEALTH | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | - |void
 
 
 # PRE_RENDER_HP_BAR
