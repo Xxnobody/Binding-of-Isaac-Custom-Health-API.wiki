@@ -51,7 +51,7 @@ Return true to prevent later callback executions.
 
 Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
-PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | table / boolean
+PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / table
 
 
 # POST_RENDER_HP_BAR
