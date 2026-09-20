@@ -4,7 +4,7 @@ Name | Function Args | Optional Args | Return Type
 ----|------|:----:|----
 ON_SAVE | ([HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups), isPreGameExit [bool]) | - | void
 ON_LOAD | - | - | [HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups)
-PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key, Amount [int]) | ([EntityPlayer](https://moddingofisaac.com/docs/rep/PlayerType.html) | variable
+PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | variable
 
 # ON_SAVE
 Called whenever Custom Health API saves data.
