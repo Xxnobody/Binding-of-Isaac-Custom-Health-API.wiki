@@ -5,7 +5,7 @@ Name | Function Args | Optional Args | Return Type
 ON_SAVE | ([HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups), isPreGameExit [boolean]) | - | void
 ON_LOAD | - | - | [HealthBackup](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Backups)
 PRE_ADD_HEALTH | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), [HealthDefinition](https://github.com/Xxnobody/Binding-of-Isaac-Custom-Health-API/wiki/Health-Definitions) Key [string], Amount [int]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / <br>(string, int)
-PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | table / boolean
+PRE_RENDER_HP_BAR | ([EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html), playerSlot [int], renderOffset [Vector], flip [boolean]) | [PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html) | boolean / table
 POST_RENDER_HP_BAR | ([PlayerType](https://moddingofisaac.com/docs/rep/PlayerType.html), [EntityPlayer](https://moddingofisaac.com/docs/rep/EntityPlayer.html),  playerSlot [int], renderOffset [Vector], totalHealthRendered [int], flip [boolean], scale [Vector], [Color](https://moddingofisaac.com/docs/rep/Color.html)) | - | void
 
 # ON_SAVE
